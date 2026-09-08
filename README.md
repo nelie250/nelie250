@@ -12,9 +12,7 @@
 
 ## About Me
 
-I'm a 4th-year Computer Science student at the University of Rwanda and a self-taught beginner full-stack developer. I enjoy building practical web applications and exploring how frontend, backend, and database systems work together.
-
-My goal is to grow into a well-rounded software developer by learning consistently, writing useful code, and turning ideas into working applications.
+I am a final-year Computer Science student at the University of Rwanda. My current primary interests are full-stack web development. I am looking for an opportunity to build my experience through working in the field. I enjoy developing applications using front-end, back-end, and databases to create functional and effective solutions to the problems of the modern world. I want to become an excellent software engineer who can write clean code so that people can use ordinary technologies every day.
 
 ## Current focus
 
