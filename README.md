@@ -62,32 +62,15 @@ A never-ending story written by the whole world, one word at a time. I built it 
 
 **Frontend**
 
-<img src="https://img.shields.io/badge/React-0F2F4A?style=flat-square&logo=react&logoColor=FFCD32" alt="React" height="26">
-<img src="https://img.shields.io/badge/Next.js-0F2F4A?style=flat-square&logo=nextdotjs&logoColor=FFCD32" alt="Next.js" height="26">
-<img src="https://img.shields.io/badge/TypeScript-0F2F4A?style=flat-square&logo=typescript&logoColor=FFCD32" alt="TypeScript" height="26">
-<img src="https://img.shields.io/badge/JavaScript-0F2F4A?style=flat-square&logo=javascript&logoColor=FFCD32" alt="JavaScript" height="26">
-<img src="https://img.shields.io/badge/Tailwind_CSS-0F2F4A?style=flat-square&logo=tailwindcss&logoColor=FFCD32" alt="Tailwind CSS" height="26">
-<img src="https://img.shields.io/badge/HTML-0F2F4A?style=flat-square&logo=html5&logoColor=FFCD32" alt="HTML" height="26">
-<img src="https://img.shields.io/badge/CSS-0F2F4A?style=flat-square&logo=css&logoColor=FFCD32" alt="CSS" height="26">
+<p><img src="https://img.shields.io/badge/React-0F2F4A?style=flat-square&logo=react&logoColor=FFCD32" alt="React"> <img src="https://img.shields.io/badge/Next.js-0F2F4A?style=flat-square&logo=nextdotjs&logoColor=FFCD32" alt="Next.js"> <img src="https://img.shields.io/badge/TypeScript-0F2F4A?style=flat-square&logo=typescript&logoColor=FFCD32" alt="TypeScript"> <img src="https://img.shields.io/badge/JavaScript-0F2F4A?style=flat-square&logo=javascript&logoColor=FFCD32" alt="JavaScript"> <img src="https://img.shields.io/badge/Tailwind_CSS-0F2F4A?style=flat-square&logo=tailwindcss&logoColor=FFCD32" alt="Tailwind CSS"> <img src="https://img.shields.io/badge/HTML-0F2F4A?style=flat-square&logo=html5&logoColor=FFCD32" alt="HTML"> <img src="https://img.shields.io/badge/CSS-0F2F4A?style=flat-square&logo=css&logoColor=FFCD32" alt="CSS"></p>
 
 **Backend**
 
-<img src="https://img.shields.io/badge/Node.js-0F2F4A?style=flat-square&logo=nodedotjs&logoColor=FFCD32" alt="Node.js" height="26">
-<img src="https://img.shields.io/badge/Express-0F2F4A?style=flat-square&logo=express&logoColor=FFCD32" alt="Express" height="26">
-<img src="https://img.shields.io/badge/REST_APIs-0F2F4A?style=flat-square" alt="REST APIs" height="26">
-<img src="https://img.shields.io/badge/PostgreSQL-0F2F4A?style=flat-square&logo=postgresql&logoColor=FFCD32" alt="PostgreSQL" height="26">
-<img src="https://img.shields.io/badge/Supabase-0F2F4A?style=flat-square&logo=supabase&logoColor=FFCD32" alt="Supabase" height="26">
-<img src="https://img.shields.io/badge/MongoDB-0F2F4A?style=flat-square&logo=mongodb&logoColor=FFCD32" alt="MongoDB" height="26">
-<img src="https://img.shields.io/badge/Prisma-0F2F4A?style=flat-square&logo=prisma&logoColor=FFCD32" alt="Prisma" height="26">
+<p><img src="https://img.shields.io/badge/Node.js-0F2F4A?style=flat-square&logo=nodedotjs&logoColor=FFCD32" alt="Node.js"> <img src="https://img.shields.io/badge/Express-0F2F4A?style=flat-square&logo=express&logoColor=FFCD32" alt="Express"> <img src="https://img.shields.io/badge/REST_APIs-0F2F4A?style=flat-square" alt="REST APIs"> <img src="https://img.shields.io/badge/PostgreSQL-0F2F4A?style=flat-square&logo=postgresql&logoColor=FFCD32" alt="PostgreSQL"> <img src="https://img.shields.io/badge/Supabase-0F2F4A?style=flat-square&logo=supabase&logoColor=FFCD32" alt="Supabase"> <img src="https://img.shields.io/badge/MongoDB-0F2F4A?style=flat-square&logo=mongodb&logoColor=FFCD32" alt="MongoDB"> <img src="https://img.shields.io/badge/Prisma-0F2F4A?style=flat-square&logo=prisma&logoColor=FFCD32" alt="Prisma"></p>
 
 **Testing and tools**
 
-<img src="https://img.shields.io/badge/Vitest-0F2F4A?style=flat-square&logo=vitest&logoColor=FFCD32" alt="Vitest" height="26">
-<img src="https://img.shields.io/badge/React_Testing_Library-0F2F4A?style=flat-square&logo=testinglibrary&logoColor=FFCD32" alt="React Testing Library" height="26">
-<img src="https://img.shields.io/badge/Postman-0F2F4A?style=flat-square&logo=postman&logoColor=FFCD32" alt="Postman" height="26">
-<img src="https://img.shields.io/badge/Git-0F2F4A?style=flat-square&logo=git&logoColor=FFCD32" alt="Git" height="26">
-<img src="https://img.shields.io/badge/GitHub-0F2F4A?style=flat-square&logo=github&logoColor=FFCD32" alt="GitHub" height="26">
-<img src="https://img.shields.io/badge/VS_Code-0F2F4A?style=flat-square" alt="VS Code" height="26">
+<p><img src="https://img.shields.io/badge/Vitest-0F2F4A?style=flat-square&logo=vitest&logoColor=FFCD32" alt="Vitest"> <img src="https://img.shields.io/badge/React_Testing_Library-0F2F4A?style=flat-square&logo=testinglibrary&logoColor=FFCD32" alt="React Testing Library"> <img src="https://img.shields.io/badge/Postman-0F2F4A?style=flat-square&logo=postman&logoColor=FFCD32" alt="Postman"> <img src="https://img.shields.io/badge/Git-0F2F4A?style=flat-square&logo=git&logoColor=FFCD32" alt="Git"> <img src="https://img.shields.io/badge/GitHub-0F2F4A?style=flat-square&logo=github&logoColor=FFCD32" alt="GitHub"> <img src="https://img.shields.io/badge/VS_Code-0F2F4A?style=flat-square" alt="VS Code"></p>
 
 ## Experience and education
 
