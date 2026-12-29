@@ -33,53 +33,9 @@ A never-ending story written by the whole world, one word at a time. I built it 
 
 <br clear="left"><br>
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="https://task-management-nelie.vercel.app/"><img src="images/task-flow.webp" alt="Task Flow sign-in screen" width="100%"></a>
-      <h4><a href="https://task-management-nelie.vercel.app/">Task Flow</a></h4>
-      <p>Plan daily work with priorities and due dates, in a private account.</p>
-      <p><b>React, Node.js, MongoDB</b></p>
-      <a href="https://github.com/nelie250/task-management-app">See the code</a>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://weather-app-nelie.vercel.app/"><img src="images/weather.webp" alt="Weather App showing the forecast for Kigali" width="100%"></a>
-      <h4><a href="https://weather-app-nelie.vercel.app/">Weather App</a></h4>
-      <p>Search any city for live weather and a five-day forecast.</p>
-      <p><b>React, JavaScript, CSS</b></p>
-      <a href="https://github.com/nelie250/weather-app">See the code</a>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://nelie.vercel.app/"><img src="images/portfolio.webp" alt="Home page of my portfolio" width="100%"></a>
-      <h4><a href="https://nelie.vercel.app/">My portfolio</a></h4>
-      <p>Designed and built by me, with my own dashboard to update it.</p>
-      <p><b>React, Vite, CSS, Node.js</b></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="https://github.com/nelie250/bug-reporter"><img src="images/bug-reporter.webp" alt="Bug Reporter form filled in for a broken button" width="100%"></a>
-      <h4><a href="https://github.com/nelie250/bug-reporter">Bug Reporter</a></h4>
-      <p>A Chrome extension for testers: click a broken element and get a ready-to-send GitHub issue.</p>
-      <p><b>React, TypeScript, Playwright</b></p>
-      <a href="https://github.com/nelie250/bug-reporter">See the code</a>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://github.com/nelie250/CareerDoc"><img src="images/careerdoc.webp" alt="CareerDoc editor beside a live resume preview" width="100%"></a>
-      <h4><a href="https://github.com/nelie250/CareerDoc">CareerDoc</a></h4>
-      <p>Write a resume or CV, see it as you type, and save it as a PDF.</p>
-      <p><b>React, Vite, CSS</b></p>
-      <a href="https://github.com/nelie250/CareerDoc">See the code</a>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://github.com/nelie250/unbored"><img src="images/unbored.webp" alt="Unbored home page with three activity cards" width="100%"></a>
-      <h4><a href="https://github.com/nelie250/unbored">Unbored</a></h4>
-      <p>Get an idea for something to do, then track your streak, even offline.</p>
-      <p><b>Next.js, TypeScript, Tailwind CSS</b></p>
-      <a href="https://github.com/nelie250/unbored">See the code</a>
-    </td>
-  </tr>
-</table>
+<p><a href="https://task-management-nelie.vercel.app/"><picture><source media="(prefers-color-scheme: light)" srcset="images/card-task-flow-light.webp"><img src="images/card-task-flow-dark.webp" alt="Task Flow: plan daily work with priorities and due dates, in a private account. React, Node.js, MongoDB." width="410"></picture></a> <a href="https://weather-app-nelie.vercel.app/"><picture><source media="(prefers-color-scheme: light)" srcset="images/card-weather-light.webp"><img src="images/card-weather-dark.webp" alt="Weather App: search any city for live weather and a five-day forecast. React, JavaScript, CSS." width="410"></picture></a> <a href="https://github.com/nelie250/bug-reporter"><picture><source media="(prefers-color-scheme: light)" srcset="images/card-bug-reporter-light.webp"><img src="images/card-bug-reporter-dark.webp" alt="Bug Reporter: a Chrome extension for testers. Click a broken element and get a ready-to-send GitHub issue. React, TypeScript, Playwright." width="410"></picture></a> <a href="https://github.com/nelie250/CareerDoc"><picture><source media="(prefers-color-scheme: light)" srcset="images/card-careerdoc-light.webp"><img src="images/card-careerdoc-dark.webp" alt="CareerDoc: write a resume or CV, see it as you type, and save it as a PDF. React, Vite, CSS." width="410"></picture></a> <a href="https://github.com/nelie250/unbored"><picture><source media="(prefers-color-scheme: light)" srcset="images/card-unbored-light.webp"><img src="images/card-unbored-dark.webp" alt="Unbored: get an idea for something to do, then track your streak, even offline. Next.js, TypeScript, Tailwind CSS." width="410"></picture></a> <a href="https://nelie.vercel.app/"><picture><source media="(prefers-color-scheme: light)" srcset="images/card-portfolio-light.webp"><img src="images/card-portfolio-dark.webp" alt="My portfolio: designed and built by me, with my own dashboard to update it. React, Vite, CSS, Node.js." width="410"></picture></a></p>
+
+More code: [Task Flow](https://github.com/nelie250/task-management-app) and [Weather App](https://github.com/nelie250/weather-app)
 
 ## Skills and tools
 
