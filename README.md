@@ -56,21 +56,34 @@ A never-ending story written by the whole world, one word at a time. I built it 
       <p><b>React, Vite, CSS, Node.js</b></p>
     </td>
   </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/nelie250/bug-reporter"><img src="images/bug-reporter.webp" alt="Bug Reporter form filled in for a broken button" width="100%"></a>
+      <h4><a href="https://github.com/nelie250/bug-reporter">Bug Reporter</a></h4>
+      <p>A Chrome extension for testers: click a broken element and get a ready-to-send GitHub issue.</p>
+      <p><b>React, TypeScript, Playwright</b></p>
+      <a href="https://github.com/nelie250/bug-reporter">See the code</a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/nelie250/CareerDoc"><img src="images/careerdoc.webp" alt="CareerDoc editor beside a live resume preview" width="100%"></a>
+      <h4><a href="https://github.com/nelie250/CareerDoc">CareerDoc</a></h4>
+      <p>Write a resume or CV, see it as you type, and save it as a PDF.</p>
+      <p><b>React, Vite, CSS</b></p>
+      <a href="https://github.com/nelie250/CareerDoc">See the code</a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/nelie250/unbored"><img src="images/unbored.webp" alt="Unbored home page with three activity cards" width="100%"></a>
+      <h4><a href="https://github.com/nelie250/unbored">Unbored</a></h4>
+      <p>Get an idea for something to do, then track your streak, even offline.</p>
+      <p><b>Next.js, TypeScript, Tailwind CSS</b></p>
+      <a href="https://github.com/nelie250/unbored">See the code</a>
+    </td>
+  </tr>
 </table>
 
 ## Skills and tools
 
-**Frontend**
-
-<p><img src="https://img.shields.io/badge/React-0F2F4A?style=flat-square&logo=react&logoColor=FFCD32" alt="React"> <img src="https://img.shields.io/badge/Next.js-0F2F4A?style=flat-square&logo=nextdotjs&logoColor=FFCD32" alt="Next.js"> <img src="https://img.shields.io/badge/TypeScript-0F2F4A?style=flat-square&logo=typescript&logoColor=FFCD32" alt="TypeScript"> <img src="https://img.shields.io/badge/JavaScript-0F2F4A?style=flat-square&logo=javascript&logoColor=FFCD32" alt="JavaScript"> <img src="https://img.shields.io/badge/Tailwind_CSS-0F2F4A?style=flat-square&logo=tailwindcss&logoColor=FFCD32" alt="Tailwind CSS"> <img src="https://img.shields.io/badge/HTML-0F2F4A?style=flat-square&logo=html5&logoColor=FFCD32" alt="HTML"> <img src="https://img.shields.io/badge/CSS-0F2F4A?style=flat-square&logo=css&logoColor=FFCD32" alt="CSS"></p>
-
-**Backend**
-
-<p><img src="https://img.shields.io/badge/Node.js-0F2F4A?style=flat-square&logo=nodedotjs&logoColor=FFCD32" alt="Node.js"> <img src="https://img.shields.io/badge/Express-0F2F4A?style=flat-square&logo=express&logoColor=FFCD32" alt="Express"> <img src="https://img.shields.io/badge/REST_APIs-0F2F4A?style=flat-square" alt="REST APIs"> <img src="https://img.shields.io/badge/PostgreSQL-0F2F4A?style=flat-square&logo=postgresql&logoColor=FFCD32" alt="PostgreSQL"> <img src="https://img.shields.io/badge/Supabase-0F2F4A?style=flat-square&logo=supabase&logoColor=FFCD32" alt="Supabase"> <img src="https://img.shields.io/badge/MongoDB-0F2F4A?style=flat-square&logo=mongodb&logoColor=FFCD32" alt="MongoDB"> <img src="https://img.shields.io/badge/Prisma-0F2F4A?style=flat-square&logo=prisma&logoColor=FFCD32" alt="Prisma"></p>
-
-**Testing and tools**
-
-<p><img src="https://img.shields.io/badge/Vitest-0F2F4A?style=flat-square&logo=vitest&logoColor=FFCD32" alt="Vitest"> <img src="https://img.shields.io/badge/React_Testing_Library-0F2F4A?style=flat-square&logo=testinglibrary&logoColor=FFCD32" alt="React Testing Library"> <img src="https://img.shields.io/badge/Postman-0F2F4A?style=flat-square&logo=postman&logoColor=FFCD32" alt="Postman"> <img src="https://img.shields.io/badge/Git-0F2F4A?style=flat-square&logo=git&logoColor=FFCD32" alt="Git"> <img src="https://img.shields.io/badge/GitHub-0F2F4A?style=flat-square&logo=github&logoColor=FFCD32" alt="GitHub"> <img src="https://img.shields.io/badge/VS_Code-0F2F4A?style=flat-square" alt="VS Code"></p>
+<p><picture><source media="(prefers-color-scheme: light)" srcset="images/skills-frontend-light.svg"><img src="images/skills-frontend-dark.svg" alt="Frontend: React, Next.js, TypeScript, JavaScript, Tailwind CSS, HTML, CSS" width="270"></picture> <picture><source media="(prefers-color-scheme: light)" srcset="images/skills-backend-light.svg"><img src="images/skills-backend-dark.svg" alt="Backend: Node.js, Express, REST APIs, PostgreSQL, Supabase, MongoDB, Prisma" width="270"></picture> <picture><source media="(prefers-color-scheme: light)" srcset="images/skills-tools-light.svg"><img src="images/skills-tools-dark.svg" alt="Testing and tools: Vitest, React Testing Library, Postman, Git, GitHub, VS Code" width="270"></picture></p>
 
 ## Experience and education
 
