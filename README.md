@@ -18,24 +18,31 @@ I am looking for an internship or junior role where I can bring that work to a t
 
 ## Projects
 
-<a href="https://www.onewordstory.me/">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="images/one-word-dark.webp">
-    <img src="images/one-word.webp" alt="Stories page of One Word" width="400" align="left">
-  </picture>
-</a>
+<a href="https://www.onewordstory.me/"><img src="images/project-one-word.webp" alt="One Word: a never-ending story, written by the whole world, one word at a time." width="100%"></a>
 
-### [One Word](https://www.onewordstory.me/)
+I built it alone, from idea to launch. New words appear live on every screen, with secure sign-in, a word filter and an admin area, all covered by automated tests.
 
-A never-ending story written by the whole world, one word at a time. I built it alone, from idea to launch: words that appear live on every screen, secure sign-in, a word filter, and an admin area, all covered by automated tests.
+**Next.js, TypeScript, Supabase, Tailwind CSS** · [Open the app](https://www.onewordstory.me/)
 
-**Next.js, TypeScript, Supabase, Tailwind CSS**
+<br>
 
-<br clear="left"><br>
+<a href="https://task-management-nelie.vercel.app/"><img src="images/project-task-flow.webp" alt="Task Flow: plan your day with priorities, due dates and a progress ring." width="100%"></a>
 
-<p><a href="https://task-management-nelie.vercel.app/"><picture><source media="(prefers-color-scheme: light)" srcset="images/card-task-flow-light.webp"><img src="images/card-task-flow-dark.webp" alt="Task Flow: plan daily work with priorities and due dates, in a private account. React, Node.js, MongoDB." width="410"></picture></a> <a href="https://weather-app-nelie.vercel.app/"><picture><source media="(prefers-color-scheme: light)" srcset="images/card-weather-light.webp"><img src="images/card-weather-dark.webp" alt="Weather App: search any city for live weather and a five-day forecast. React, JavaScript, CSS." width="410"></picture></a> <a href="https://github.com/nelie250/bug-reporter"><picture><source media="(prefers-color-scheme: light)" srcset="images/card-bug-reporter-light.webp"><img src="images/card-bug-reporter-dark.webp" alt="Bug Reporter: a Chrome extension for testers. Click a broken element and get a ready-to-send GitHub issue. React, TypeScript, Playwright." width="410"></picture></a> <a href="https://careerdoc-nelie.vercel.app/"><picture><source media="(prefers-color-scheme: light)" srcset="images/card-careerdoc-light.webp"><img src="images/card-careerdoc-dark.webp" alt="CareerDoc: write a resume or CV, see it as you type, and save it as a PDF. React, Vite, CSS." width="410"></picture></a> <a href="https://unbored-nelie.netlify.app/"><picture><source media="(prefers-color-scheme: light)" srcset="images/card-unbored-light.webp"><img src="images/card-unbored-dark.webp" alt="Unbored: get an idea for something to do, or unwind with a mandala of light. It works offline too. Next.js, TypeScript, Tailwind CSS." width="410"></picture></a> <a href="https://nelie.vercel.app/"><picture><source media="(prefers-color-scheme: light)" srcset="images/card-portfolio-light.webp"><img src="images/card-portfolio-dark.webp" alt="My portfolio: designed and built by me, with my own dashboard to update it. React, Vite, CSS, Node.js." width="410"></picture></a></p>
+Each person has a private account where they can search, filter and sort their tasks.
 
-More code: [Task Flow](https://github.com/nelie250/task-management-app), [Weather App](https://github.com/nelie250/weather-app), [CareerDoc](https://github.com/nelie250/CareerDoc) and [Unbored](https://github.com/nelie250/unbored)
+**React, Node.js, MongoDB** · [Open the app](https://task-management-nelie.vercel.app/) · [See the code](https://github.com/nelie250/task-management-app)
+
+<br>
+
+<a href="https://github.com/nelie250/bug-reporter"><img src="images/project-bug-reporter.webp" alt="Bug Reporter: click a broken element and get a complete GitHub issue." width="100%"></a>
+
+A Chrome extension for testers. It adds a marked screenshot, technical details and recent console errors to the report.
+
+**React, TypeScript, Playwright** · [See the code](https://github.com/nelie250/bug-reporter)
+
+<br>
+
+**More projects:** [CareerDoc](https://careerdoc-nelie.vercel.app/), [Unbored](https://unbored-nelie.netlify.app/) and [Weather App](https://weather-app-nelie.vercel.app/)
 
 ## Skills and tools
 
